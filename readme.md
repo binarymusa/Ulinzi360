@@ -1,6 +1,6 @@
 # ULINZI 360
 
-**Ulinzi 360** is a Security starup company providing consultancy, enterprise security assessments, risk advisory, and digital protection solutions [ulinzi360.co.ke](`https://ulinzi360.co.ke`)
+**Ulinzi 360** is a Security starup company providing consultancy, enterprise security assessments, risk advisory, and digital protection solutions [ulinzi360.co.ke](https://ulinzi360.co.ke)
 
 ---
 
