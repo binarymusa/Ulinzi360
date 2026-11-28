@@ -50,4 +50,6 @@ Ulinzi360/
 
 ## Collaborations
 
-[![@peer-username](https://github.com/Anthony-subo.png?size=3)](https://github.com/Anthony-subo) **Peer Name** (`@Anthony-subo`) — Frontend Lead
+<a href="https://github.com/Anthony-subo">
+  <img src="https://images.weserv.nl/?url=github.com/Anthony-subo.png&w=48&h=48&fit=cover&mask=circle" width="28" height="28" alt="@Anthony-subo" />
+</a> **Anthony** ([@Anthony-subo](https://github.com/Anthony-subo)) — Frontend Lead
