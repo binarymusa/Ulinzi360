@@ -34,9 +34,9 @@ Ulinzi360/
 
 ###  Backend Tooling
 * **Domain Registrar:** `Truehost` (`ulinzi360.co.ke`)
-* **Page Hosting:** `Github Pages`. *(scheduled for migration to Truehost cPanel hosting for unified web and mail management)*
+* **Page Hosting:** `Truehost hosting`
 * **DNS Resolver & Edge Security:** `Cloudflare`
-* **Email routing:** `Cloudflare` *(transitioning to Truehost cPanel IMAP/SMTP/Webmail)*
+* **Email routing:** `Truehost cPanel IMAP/SMTP/Webmail`
 * **Form API:** `Formspree`   
 
 ---
