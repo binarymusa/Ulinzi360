@@ -4,26 +4,6 @@
 
 ---
 
-## Repository Structure
-
-```text
-Ulinzi360/
-├── css/                
-├── images/            
-├── js/                 
-├── about.html          
-├── approach.html       
-├── clients.html        
-├── CNAME               
-├── contact.html        
-├── footer.html         
-├── header.html         
-├── index.html        
-├── insights.html       
-├── services.html       
-└── sitemap.xml        
-```
-
 ---
 
 ## Tech Stack and Tooling
